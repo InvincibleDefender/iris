@@ -1,0 +1,6 @@
+# Pinned dependency versions for reproducible results.
+# (Exact versions installed and verified for this project.)
+scikit-learn==1.9.0
+pandas==3.0.3
+numpy==2.5.0
+joblib==1.5.3

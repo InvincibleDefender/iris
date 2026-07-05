@@ -1,0 +1,27 @@
+# Keep the Docker image small and clean by excluding files the container
+# doesn't need. (Mirrors a typical .gitignore.)
+
+# Python caches and bytecode
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments (the image installs its own deps via requirements.txt)
+.venv/
+venv/
+env/
+
+# Trained models — these are generated at run time and can be large. We mount a
+# host folder for them instead (see README). Excluding them keeps the image lean.
+models/
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+
+# Docs and version control
+*.md
+.git/
+.gitignore
